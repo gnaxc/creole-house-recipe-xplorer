@@ -1,0 +1,46 @@
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.thumb {
+  border-radius: 8px;
+}
+
+.title {
+  font-size: 16px;
+  margin: 0;
+}
+
+.link,
+.back {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero {
+  max-width: 520px;
+  border-radius: 12px;
+  margin: 10px 0 14px;
+}
+
+.instructions {
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
