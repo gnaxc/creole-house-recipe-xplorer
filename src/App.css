@@ -5,11 +5,93 @@
 }
 
 .header {
-  padding: 16px;
-  border-bottom: 1px solid #e5e7eb;
+
+  background: #4B2E83;
+
+  border-bottom: 6px solid #B7A57A;
+
+  padding: 15px 10px;
+}
+
+.header-inner {
+
+  max-width: 1000px;
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.logo {
+
+  width: 60px;
+
+  height: auto;
+}
+
+.header h1 {
+
+  color: white;
+
+  font-size: 26px;
+
+  margin: 0;
+
+  font-weight: bold;
 }
 
 .main {
-  padding: 16px;
+
   flex: 1;
+
+  padding: 30px 20px;
+
+  display: flex;
+
+  justify-content: center;
+}
+.footer {
+
+  background: #2A1458;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 14px;
+
+  font-size: 14px;
+
+  border-top: 4px solid #B7A57A;
+
+  margin-top: auto;
+}
+.searchRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 14px 0 22px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 2px solid var(--uw-purple);
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.searchInput:focus {
+  border-color: var(--uw-gold);
+}
+
+.searchMeta {
+  font-weight: bold;
+  color: var(--uw-dark-purple);
 }
